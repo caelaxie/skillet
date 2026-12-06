@@ -93,6 +93,7 @@ npx skills use caelaxie/skillet@commit
 | `rust-guidelines` | Rust coding, review, test, Cargo, and API guidance with focused local references and official-doc fallback for uncovered details. |
 | `sql-antipatterns` | Audits PostgreSQL designs for anti-patterns and recommends constraint-first alternatives. |
 | `stash-override-rules` | Helps author, merge, and validate Stash VPN override rules and routing behavior. |
+| `word-in-context` | Builds active vocabulary mastery with attested real-world sentences, core imagery, collocations, semantic prosody, near-synonym contrasts, and staged sentence drills. |
 
 ## Repository layout
 

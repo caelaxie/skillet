@@ -42,6 +42,13 @@
         "hermes-plugin-development",
         "model-detector"
       ]
+    },
+    {
+      "title": "Language & learning",
+      "description": "Vocabulary mastery, attested usage analysis, and active sentence practice.",
+      "skills": [
+        "word-in-context"
+      ]
     }
   ]
 }
