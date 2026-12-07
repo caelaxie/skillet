@@ -1,0 +1,7 @@
+interface:
+  display_name: "Word in Context"
+  short_description: "Active vocabulary mastery with attested real-world quotes, collocations, prosody, and drills"
+  default_prompt: "Use $word-in-context to build active mastery of a target word with attested real-world sentences, collocations, semantic prosody, boundary traps, and practice drills."
+
+policy:
+  allow_implicit_invocation: false

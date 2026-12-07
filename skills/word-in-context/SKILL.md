@@ -1,6 +1,7 @@
 ---
 name: word-in-context
-description: Build active mastery of a target vocabulary word using attested real-world sentences, core imagery, collocations, semantic prosody, positional traps, near-synonym contrasts, and staged sentence drills. Use when the user asks to learn a word deeply, wants real literary or journalistic examples, compares confusable words (e.g., impinge vs. infringe vs. encroach), wants a quick mid-draft usage sanity check, asks for active vocabulary drills, or submits practice sentences for critique.
+description: Manual-invocation skill for building active mastery of a target vocabulary word using attested real-world sentences, core imagery, collocations, semantic prosody, positional traps, near-synonym contrasts, and staged sentence drills. Only use when the user explicitly invokes word-in-context (e.g., /word-in-context or $word-in-context). Do not activate automatically from general prompts.
+disable-model-invocation: true
 ---
 
 # Word in Context
@@ -9,11 +10,13 @@ Move a learner from passive recognition to natural active production by combinin
 
 ## When to Use
 
-- The user wants to learn a word or a specific sense of a word beyond a dictionary gloss.
-- The user asks for real-world, literary, journalistic, or corpus sentences showing a word in action.
-- The user wants to distinguish 2 to 3 confusable near-synonyms in real contexts.
-- The user wants a quick mid-draft check on whether a word fits a sentence's tone, collocation, or slot.
-- The user asks for active drills or submits practice sentences for diagnostic feedback.
+Run this skill only when the user explicitly invokes it (for example, via `/word-in-context` or `$word-in-context`). Do not activate it automatically from general prompts. Once invoked, it covers:
+
+- Learning a word or a specific sense of a word beyond a dictionary gloss.
+- Pulling real-world, literary, journalistic, or corpus sentences showing a word in action.
+- Distinguishing 2 to 3 confusable near-synonyms in real contexts.
+- Running a quick mid-draft check on whether a word fits a sentence's tone, collocation, or slot.
+- Running active drills or giving diagnostic feedback on practice sentences.
 
 ## Reference Files
 
